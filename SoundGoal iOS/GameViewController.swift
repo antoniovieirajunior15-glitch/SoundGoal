@@ -14,16 +14,15 @@ class GameViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         
-        let scene = GameScene.newGameScene()
 
         // Present the scene
-        let skView = self.view as! SKView
-        skView.presentScene(scene)
-        
-        skView.ignoresSiblingOrder = true
-        skView.showsFPS = true
-        skView.showsNodeCount = true
-    }
+        let menuScene = MenuScene(size: view.bounds.size)
+            menuScene.scaleMode = .aspectFill
+            let skView = self.view as! SKView
+            
+            skView.presentScene(menuScene)
+            
+        }
 
     override var supportedInterfaceOrientations: UIInterfaceOrientationMask {
         if UIDevice.current.userInterfaceIdiom == .phone {
