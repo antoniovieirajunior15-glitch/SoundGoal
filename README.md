@@ -34,8 +34,11 @@ The goalkeeper always dives to the side opposite to the coach's call. Trust what
 
 Built with
 Swift + SpriteKit for scenes, animations and shot physics
+
 AVFoundation (AVAudioPlayer and AVAudioEngine with pan) for music, sound effects and left/right coach calls
+
 UIKit (UIImpactFeedbackGenerator) for haptic feedback
+
 Pixel art graphics and the Retro Gaming font
 
 Getting started
