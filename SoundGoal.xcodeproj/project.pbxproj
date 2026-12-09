@@ -6,45 +6,70 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A9AD5A5F30C0B9B800BA02A7 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9AD5A5E30C0B9B800BA02A7 /* SceneDelegate.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		A948AFD230A744FF009A56B8 /* SoundGoal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SoundGoal.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A9AD5A5E30C0B9B800BA02A7 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		A948AFE330A744FF009A56B8 /* Exceptions for "SoundGoal Shared" folder in "SoundGoal iOS" target */ = {
+		A948B00F30A74C26009A56B8 /* Exceptions for "SoundGoal iOS" folder in "SoundGoal iOS" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
-				Actions.sks,
+				"/Localized: Main.storyboard",
+				AppDelegate.swift,
 				Assets.xcassets,
-				GameScene.sks,
-				GameScene.swift,
+				GameViewController.swift,
+				menuscene.sks,
+				"Retro Gaming.ttf",
+				scenes/GameScene.swift,
+				scenes/MenuScene.swift,
+				scenes/OptionsScene.swift,
+				scenes/TutorialScene.swift,
+				"Sounds/AudioCleaner_Download_SOM DE GRITO DE GOL DA TORCIDA | SOUND OF SCREAMING GOAL BY THE FANS.mp3",
+				Sounds/audiogolparafora.mp3,
+				"Sounds/mirthaflare-ian-aisling-main-version-22101-02-36.mp3",
+				"Sounds/salamisound-4410596-keychain-rattle-jingle.mp3",
+				Sounds/Soundstoggle.mp3,
+				"Sounds/WhatsApp-Audio-2026-12-04-at-05.14.00-2.mp3",
+				Ultis/Haptics.swift,
+				Ultis/SoundManager.swift,
+				Ultis/Utils.swift,
+				UserCoding.swift,
 			);
 			target = A948AFD130A744FF009A56B8 /* SoundGoal iOS */;
 		};
-		A948AFE730A744FF009A56B8 /* Exceptions for "SoundGoal iOS" folder in "SoundGoal iOS" target */ = {
+		A9F40F5530C2BFEE00F88E33 /* Exceptions for "instruções" folder in "SoundGoal iOS" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
-				Info.plist,
+				"GO! GO! GO!.mp3",
+				"LEFT! LEFT! KICK TO THE LEFT!.mp3",
+				"MIDDLE! MIDDLE! SHOOT STRAIGHT AHEAD!.mp3",
+				"NOW! SHOOT!.mp3",
+				"RIGHT!RIGHT! KICK TO THE RIGHT!.mp3",
 			);
 			target = A948AFD130A744FF009A56B8 /* SoundGoal iOS */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		A948AFC930A744FD009A56B8 /* SoundGoal Shared */ = {
+		A948B00730A74C25009A56B8 /* SoundGoal iOS */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				A948AFE330A744FF009A56B8 /* Exceptions for "SoundGoal Shared" folder in "SoundGoal iOS" target */,
-			);
-			path = "SoundGoal Shared";
-			sourceTree = "<group>";
-		};
-		A948AFD430A744FF009A56B8 /* SoundGoal iOS */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				A948AFE730A744FF009A56B8 /* Exceptions for "SoundGoal iOS" folder in "SoundGoal iOS" target */,
+				A948B00F30A74C26009A56B8 /* Exceptions for "SoundGoal iOS" folder in "SoundGoal iOS" target */,
 			);
 			path = "SoundGoal iOS";
+			sourceTree = "<group>";
+		};
+		A9F40F5230C2BFDC00F88E33 /* instruções */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A9F40F5530C2BFEE00F88E33 /* Exceptions for "instruções" folder in "SoundGoal iOS" target */,
+			);
+			path = "instruções";
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -63,9 +88,10 @@
 		A948AFC430A744FD009A56B8 = {
 			isa = PBXGroup;
 			children = (
-				A948AFC930A744FD009A56B8 /* SoundGoal Shared */,
-				A948AFD430A744FF009A56B8 /* SoundGoal iOS */,
+				A9AD5A5E30C0B9B800BA02A7 /* SceneDelegate.swift */,
+				A948B00730A74C25009A56B8 /* SoundGoal iOS */,
 				A948AFD330A744FF009A56B8 /* Products */,
+				A9F40F5230C2BFDC00F88E33 /* instruções */,
 			);
 			sourceTree = "<group>";
 		};
@@ -91,9 +117,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				A948AFD430A744FF009A56B8 /* SoundGoal iOS */,
 			);
 			name = "SoundGoal iOS";
 			packageProductDependencies = (
@@ -151,6 +174,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A9AD5A5F30C0B9B800BA02A7 /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -164,13 +188,14 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = P65645Q8DA;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "SoundGoal iOS/Info.plist";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UIStatusBarHidden = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -181,6 +206,10 @@
 				PRODUCT_NAME = SoundGoal;
 				SDKROOT = iphoneos;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -197,13 +226,14 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = P65645Q8DA;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "SoundGoal iOS/Info.plist";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UIStatusBarHidden = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -214,6 +244,10 @@
 				PRODUCT_NAME = SoundGoal;
 				SDKROOT = iphoneos;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;

@@ -7,32 +7,42 @@
 
 import UIKit
 import SpriteKit
-import GameplayKit
 
 class GameViewController: UIViewController {
 
+    override func loadView() {
+        self.view = SKView()
+    }
+
     override func viewDidLoad() {
         super.viewDidLoad()
-        
 
-        // Present the scene
-        let menuScene = MenuScene(size: view.bounds.size)
-            menuScene.scaleMode = .aspectFill
-            let skView = self.view as! SKView
-            
-            skView.presentScene(menuScene)
-            
-        }
+        let skView = self.view as! SKView
+        skView.ignoresSiblingOrder = true
+        skView.showsFPS = true      
+        skView.showsNodeCount = true
+    }
 
+    override func viewDidLayoutSubviews() {
+        super.viewDidLayoutSubviews()
+
+        let skView = self.view as! SKView
+        guard skView.scene == nil, skView.bounds.size != .zero else { return }
+
+        let menuScene = MenuScene(size: skView.bounds.size)
+        menuScene.scaleMode = .aspectFill
+        skView.presentScene(menuScene)
+    }
+
+    // O jogo só funciona deitado: sempre na horizontal, desde a abertura
     override var supportedInterfaceOrientations: UIInterfaceOrientationMask {
-        if UIDevice.current.userInterfaceIdiom == .phone {
-            return .allButUpsideDown
-        } else {
-            return .all
-        }
+        .landscape
+    }
+    
+    override var preferredInterfaceOrientationForPresentation: UIInterfaceOrientation {
+        .landscapeRight
     }
 
-    override var prefersStatusBarHidden: Bool {
-        return true
-    }
+    override var prefersStatusBarHidden: Bool { true }
+    override var prefersHomeIndicatorAutoHidden: Bool { true }
 }
