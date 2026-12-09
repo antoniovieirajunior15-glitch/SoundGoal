@@ -43,7 +43,7 @@ In **blind football** (5-a-side football for visually impaired players), the bal
 The project is built entirely with native Apple frameworks, using sound and touch as the main ways to play.
  
 - **Platform:** iOS / iPadOS (Deployment Target: 26.5+)
-- **Language:** Swift 5.0+
+- **Language:** Swift
 - **Game Engine:** SpriteKit
 - **Audio:** AVFoundation (AVAudioPlayer and AVAudioEngine with stereo panning)
 - **Haptics:** UIKit (UIImpactFeedbackGenerator)
