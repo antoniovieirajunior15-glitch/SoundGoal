@@ -59,9 +59,11 @@ The project is built entirely with native Apple frameworks, using sound and touc
  
 **Steps:**
  
-1. Clone the repository:
+1. Clone the repository and open the project:
    ```bash
-   git clone https://github.com/<your-username>/SoundGoal.git
+   git clone https://github.com/antoniovieirajunior15-glitch/SoundGoal.git
+   cd SoundGoal
+   open SoundGoal.xcodeproj
    ```
 2. Open `SoundGoal.xcodeproj` in Xcode.
 3. Select the **SoundGoal iOS** target and choose your team under *Signing & Capabilities*.
