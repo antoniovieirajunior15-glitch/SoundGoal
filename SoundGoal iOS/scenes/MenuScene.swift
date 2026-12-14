@@ -30,13 +30,13 @@ class MenuScene: SKScene {
         background.alpha = 0.7
         background.name = "background"
         
-        // Logo do jogo no topo (imagem com proporção 3:1)
+    
         logo = SKSpriteNode(imageNamed: "logo")
         logo.scale(to: CGSize(width: 570, height: 190))
         logo.position = CGPoint(x: realSize.width/2, y: realSize.height * 0.64)
         logo.zPosition = 2
         
-        // Botão Start abaixo da logo, mantendo a proporção da imagem (294x114)
+
         playButton = SKSpriteNode(imageNamed: "playButton")
         playButton.scale(to: CGSize(width: 260, height: 260 * 114 / 294))
         playButton.position = CGPoint(x: realSize.width/2, y: realSize.height * 0.2)
@@ -81,7 +81,6 @@ class MenuScene: SKScene {
             let location = touch.location(in: self)
             let touchedNode = atPoint(location)
             if let name = touchedNode.name {
-                // O botão de som toca o clique só depois de ligar/desligar (ver abaixo)
                 if name.contains("Button") && name != "soundButton" {
                     vibrate(with: .light)
                     SoundManager.shared.playButtonSound()
@@ -105,7 +104,6 @@ class MenuScene: SKScene {
                 case "soundButton":
                     vibrate(with: .light)
                     SoundManager.shared.changeSound()
-                    // Só faz o clique ao ligar o som; ao desligar fica em silêncio
                     if SoundManager.shared.soundEnabled {
                         SoundManager.shared.playButtonSound()
                     }
